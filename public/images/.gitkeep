@@ -1,0 +1,8 @@
+# Static Assets Directory
+
+This directory is reserved for static assets like images, fonts, and other files that will be served directly by Vercel.
+
+Place your static files here:
+- Images in `/public/images/`
+- Fonts in `/public/fonts/`
+- Other assets in appropriate subdirectories
